@@ -1,0 +1,6 @@
+{
+  "name": "Grant Submission Portal",
+  "description": "A secure, enterprise-grade AI grant submission portal featuring user auth, draft/submission flow, budget and project timeline tracking, status monitoring dashboard, and an administrative review panel with change logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
